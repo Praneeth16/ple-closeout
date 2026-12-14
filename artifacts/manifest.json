@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-14T08:22:40Z",
+  "harness": {
+    "name": "closeout",
+    "model_api": "google-cloud/claude-opus-5-5",
+    "tree": "b47477f5d8f9bce88bd24dd39d880e43f92d15e87c9b8474cd193742b570ac37",
+    "files": {
+      ".gitignore": "100644 fecbc0deb74488e86d06fecc089c1dbbf41f8b8e",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 4a25f0b6092b994aa4445d3e72c3253f3866e576",
+      "check_files.py": "100644 246b06864a7bd53a5914f4199044680bcd60c9d5",
+      "documents.py": "100644 43c52c3e45fb976073b0a95fb443efee294a59f8",
+      "harness.py": "100644 7c97d388ad2d9a20b4e6cb4d5a8990912c0330a3",
+      "pdf_reader.py": "100644 2b34df3d121b3c9a7782cbaebccc2c58017e00fd",
+      "requirements.txt": "100644 fb5299b8ec8779a544e97129a19afee0bdaaf2c5",
+      "serve.py": "100644 e9bb7aedad8d04e7dd6ae98c6d73502d2c10dbea",
+      "submission.yaml": "100644 47f38807a021b115c225e20a4e246d67c6f4aef6",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "test_closeout.py": "100644 900f779b3ee0dcc46411f71863ebec3775739502",
+      "test_documents.py": "100644 12f2a475390a3d9a764ae6429529a8e2487305b4"
+    },
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "mv-conveyance-study": {
+      "run": "closeout-20261214-131552",
+      "trial": "mv-conveyance-study__j2AhwRj",
+      "ended": "ok",
+      "reward": 0.281167,
+      "tree": "b47477f5d8f9bce88bd24dd39d880e43f92d15e87c9b8474cd193742b570ac37",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip": "96cf2d7ee7feb64d6385c81b5d28cbe13723c70a"
+      },
+      "final_message": "c6eeed8531ab3f966f6a207fe798162dd79a2c29",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
